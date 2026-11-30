@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moje linki</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #5c5d55;
+  color: white;
+  min-height: 100vh;
+}
+
+.hero {
+  height: 440px;
+  background:
+    linear-gradient(to bottom, transparent, #5c5d55),
+    url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1200");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 30px;
+}
+
+h1 {
+  font-size: clamp(35px, 8vw, 75px);
+  font-weight: 900;
+  text-align: center;
+  margin: 0;
+  text-shadow: 2px 3px 5px #333;
+}
+
+.links {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 0 25px;
+}
+
+.link {
+  background: #929288;
+  color: #111;
+  min-height: 115px;
+  border-radius: 17px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: clamp(18px, 4vw, 27px);
+  text-align: center;
+  padding: 20px;
+  transition: 0.2s;
+}
+
+.link:hover {
+  background: #b4b4aa;
+  transform: scale(1.02);
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  font-size: 35px;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>@twoj_nick</h1>
+</div>
+
+<div class="links">
+
+  <a class="link" href="https://google.com" target="_blank">
+    🛍️ Mój pierwszy link
+  </a>
+
+  <a class="link" href="https://tiktok.com" target="_blank">
+    ⭐ Moje TikTok finds
+  </a>
+
+  <a class="link" href="https://discord.com" target="_blank">
+    💬 Mój Discord
+  </a>
+
+</div>
+
+<footer>♪</footer>
+
+</body>
+</html>
